@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy · VIDEO-ENGINE</title>
+  <meta name="description" content="How VIDEO-ENGINE uses data from YouTube API Services and Google sign-in.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a class="brand" href="./">VIDEO-ENGINE</a>
+    <nav>
+      <a href="./">Home</a>
+      <a href="privacy.html">Privacy Policy</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Privacy Policy</h1>
+    <p class="meta">Effective date: 10 December 2026</p>
+
+    <p>This policy explains what data VIDEO-ENGINE accesses through Google sign-in and YouTube API Services, how it uses, stores and shares that data, and how you can revoke access or ask for deletion.</p>
+
+    <div class="note">
+      <p><strong>VIDEO-ENGINE uses YouTube API Services.</strong> By using VIDEO-ENGINE you agree to be bound by the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>. Google's handling of your data is described in the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+    </div>
+
+    <h2>1. Who we are</h2>
+    <p>VIDEO-ENGINE is a private production tool built and operated by Luis, the owner of the YouTube channel it manages ("we", "us"). It runs on the operator's own computer. The only Google account that signs in to it is the account of the operator's own YouTube channel. It is not offered to the public.</p>
+
+    <h2>2. Permissions we request</h2>
+    <p>When the channel owner signs in with Google, VIDEO-ENGINE requests only these two permissions (OAuth scopes):</p>
+    <ul>
+      <li><code>https://www.googleapis.com/auth/youtube.force-ssl</code>: to read the channel's identity, read comments on the channel's videos, post replies to those comments, and (only after the owner approves each video) upload or schedule the owner's own videos.</li>
+      <li><code>https://www.googleapis.com/auth/yt-analytics.readonly</code>: read-only access to analytics reports for the channel's own videos.</li>
+    </ul>
+    <p>We do not request access to Gmail, Google Drive, contacts, calendar, location or any other Google data outside YouTube.</p>
+
+    <h2>3. Data we access</h2>
+    <h3>About the authorized channel</h3>
+    <ul>
+      <li>Channel ID, title and public statistics (for example, the number of videos).</li>
+      <li>Analytics for the channel's own videos: views, engaged views, watch time, average view duration and percentage, likes, comments, shares, subscribers gained, audience retention by moment of the video, and traffic sources.</li>
+      <li>Public statistics of the channel's own videos (view, like and comment counts) when analytics are not yet available.</li>
+    </ul>
+    <h3>About people who comment on the channel's videos</h3>
+    <ul>
+      <li>For each public comment on the channel's own videos: the comment ID, video ID, the commenter's public display name and channel ID, the comment text, the publication date, and whether the channel has already replied.</li>
+    </ul>
+    <p>We do not access commenters' private data. We only see what YouTube shows publicly under the channel's videos.</p>
+
+    <h2>4. How we use the data</h2>
+    <ul>
+      <li><strong>Improve the channel's own videos.</strong> A scheduled task on the operator's computer runs once a day. It saves analytics snapshots for recently published videos, so that the operator can compare retention with the script and learn what works.</li>
+      <li><strong>Manage the community.</strong> The same daily task reads new comments, sorts them (to reply, to ignore, or to review in person) and puts them in a local queue. Comments that need personal attention, such as complaints, sensitive topics or possible abuse, are flagged for the operator to review. Nothing is deleted or hidden, and no user is blocked.</li>
+      <li><strong>Reply to comments.</strong> Replies are posted to YouTube only when the operator has turned replies on. They are subject to a daily limit, a minimum time between replies, content rules, and a check that the channel has not already answered.</li>
+      <li><strong>Publish the operator's own videos.</strong> Uploads or scheduled publications happen only after the operator approves each video.</li>
+      <li><strong>Keep access working.</strong> A daily check confirms that the access token can still be renewed and warns the operator before it expires.</li>
+    </ul>
+    <p>We do not use the data for advertising, we do not build profiles of commenters, and we do not sell the data.</p>
+
+    <h2>5. Google API Services User Data Policy and Limited Use</h2>
+    <p>VIDEO-ENGINE's use and transfer of information received from Google APIs to any other app will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. In particular:</p>
+    <ul>
+      <li>we use Google user data only to provide the features described in this policy to the channel owner;</li>
+      <li>we transfer it only as described in section 7, to provide those features, to comply with the law, or for security;</li>
+      <li>we do not use it to serve advertising;</li>
+      <li>no person reads it except the operator, with the operator's own consent, for the purposes above, for security, or to comply with the law;</li>
+      <li>we do not use it to develop, improve or train generalized artificial intelligence or machine learning models.</li>
+    </ul>
+    <p>We also follow the <a href="https://developers.google.com/youtube/terms/api-services-terms-of-service">YouTube API Services Terms of Service</a> and the <a href="https://developers.google.com/youtube/terms/developer-policies">YouTube API Services Developer Policies</a>.</p>
+
+    <h2>6. How we store and protect the data</h2>
+    <ul>
+      <li>All data is stored locally on the operator's own computer. VIDEO-ENGINE has no server and no online database.</li>
+      <li>The OAuth refresh token is kept in a local configuration file that is excluded from version control and is never printed or shared. The OAuth client credentials are kept in a separate folder outside the project.</li>
+      <li>Analytics snapshots, the comment queue, the record of replies and the list of comments flagged for review are kept as local files on the same computer.</li>
+      <li>Access tokens are short-lived and are requested from Google only when a task needs them.</li>
+      <li>All requests to Google use HTTPS.</li>
+    </ul>
+
+    <h2>7. Sharing</h2>
+    <p>We do not sell, rent or publish Google user data. We share it only in these cases:</p>
+    <ul>
+      <li><strong>AI assistant used by the operator.</strong> The operator uses Claude, an AI assistant from Anthropic, to help draft comment replies and to analyse the channel's performance. For this, comment text, commenter display names and analytics figures may be sent to Anthropic. They are used only to perform these tasks for the operator, under Anthropic's commercial terms, and not to train generalized AI models.</li>
+      <li><strong>YouTube.</strong> Replies and approved videos are sent to YouTube, which publishes them on the channel.</li>
+      <li><strong>Law and safety.</strong> If the law requires it, or to protect the security of the channel or other people.</li>
+    </ul>
+
+    <h2>8. Retention and deletion</h2>
+    <ul>
+      <li>Analytics snapshots and comment records are kept only as long as they are useful to manage the channel. Data that YouTube API Services no longer lets us keep is deleted or refreshed.</li>
+      <li>If access is revoked, or if we can no longer confirm the authorization, VIDEO-ENGINE stops reading data, and stored data obtained from YouTube API Services is deleted within 30 days.</li>
+      <li>If you commented on the channel's videos and want us to delete the records of your comments, contact us (section 11). We delete them within 30 days. Deleting your comment on YouTube also removes it from YouTube itself.</li>
+    </ul>
+
+    <h2>9. How to revoke access</h2>
+    <p>In addition to the deletion process above, the account owner can revoke VIDEO-ENGINE's access to their Google account at any time through the Google security settings page: <a href="https://security.google.com/settings/security/permissions">https://security.google.com/settings/security/permissions</a>. Choose VIDEO-ENGINE and remove access. After that, VIDEO-ENGINE can no longer read or post anything.</p>
+
+    <h2>10. Cookies and this website</h2>
+    <p>VIDEO-ENGINE is a desktop tool. It does not place cookies or similar technologies on your browser or device. This website is a static page with no cookies, no analytics and no forms. It is hosted on GitHub Pages, and GitHub may log technical data such as IP addresses for security, as described in the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>.</p>
+
+    <h2>11. Contact</h2>
+    <p>For privacy questions, complaints or deletion requests, open an issue at <a href="https://github.com/luchomaru/video-engine-site/issues">github.com/luchomaru/video-engine-site/issues</a>. Do not post personal information in a public issue: just ask to be contacted, and we will answer there.</p>
+
+    <h2>12. Children</h2>
+    <p>VIDEO-ENGINE is not directed at children and is used only by the channel's adult owner.</p>
+
+    <h2>13. Changes</h2>
+    <p>If this policy changes, we will update this page and its effective date. If a change affects how Google user data is used, we will ask the channel owner for consent again before applying it.</p>
+  </main>
+
+  <footer>
+    <p>VIDEO-ENGINE uses YouTube API Services. YouTube is a trademark of Google LLC. VIDEO-ENGINE is not affiliated with or endorsed by Google or YouTube.</p>
+    <p><a href="./">Home</a> · <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a> · <a href="https://policies.google.com/privacy">Google Privacy Policy</a></p>
+  </footer>
+</body>
+</html>
